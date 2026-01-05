@@ -1,0 +1,50 @@
+/* src/index.css */
+@import "tailwindcss";
+html {
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease, fill 0.2s ease, stroke 0.2s ease;
+}
+
+/* Class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom scrollbar (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #302f2f;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0e0e0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #161616;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #222223;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1b1b1b;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #19191a;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease,
+    color 0.3s ease;
+}
